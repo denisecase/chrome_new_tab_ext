@@ -1,6 +1,6 @@
 {
   "name": "chrome_new_tab_ext",
-  "version": "1.0.1",
+  "version": "0.5.0",
   "description": "Customized Chrome 'New Tab' Extension, which can be updated to reflect current links each semester",
   "keywords": [
     "chrome-extension",
@@ -11,10 +11,10 @@
     "javascript",
     "location"
   ],
-  "homepage": "https://bitbucket.org/professorcase/chrome_new_tab_ext#readme",
+  "homepage": "https://github.com/denisecase/chrome_new_tab_ext#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://professorcase@bitbucket.org/professorcase/chrome_new_tab_ext.git"
+    "url": "git+https://github.com/denisecase/chrome_new_tab_ext.git"
   },
   "license": "MIT",
   "author": "Denise Case",

@@ -1,0 +1,83 @@
+# ============================================================
+# CITATION.cff (How to cite this project)
+# ============================================================
+# REQ: Professional open projects SHOULD include this file.
+# USAGE: See https://citation-file-format.github.io/ for details.
+# check with:
+# uvx cffconvert --validate
+
+cff-version: "1.2.0"
+message: "If you use this work, please cite it using the metadata in CITATION.cff."
+type: software
+
+title: "NWCase: New Tab Extension"
+version: "0.5.0"
+date-released: "2026-12-25"
+
+authors:
+  - family-names: Case
+    given-names: Denise M.
+    orcid: "https://orcid.org/0000-0001-6165-7389"
+    affiliation: "Northwest Missouri State University, School of Computer Science and Information Systems, Maryville, MO, USA"
+repository-code: "https://github.com/denisecase/chrome_new_tab_ext"
+url: "https://github.com/denisecase/chrome_new_tab_ext"
+
+abstract: >
+  A personal Chrome new tab extension providing a
+  starting page for academic, professional, and everyday activities.
+  Links and resources are updated each semester to support
+  changing courses, projects, and workflows.
+  The project also serves as an educational example of practical
+  web development using HTML, CSS, JavaScript, JSON,
+  and Chrome extension development and distribution.
+  Based on the SIGCSE 2018 workshop
+  "Chrome Home: Six Fun Activities Introducing Basic Web
+  Programming Techniques" presented on February 23, 2018.
+
+keywords:
+  - chrome-extension
+  - browser-extension
+  - new-tab
+  - web-development
+  - web-programming
+  - productivity
+  - personalization
+  - academic-workflows
+  - computer-science-education
+  - computing-education
+  - educational-software
+  - sigcse
+  - html
+  - css
+  - javascript
+  - json
+  - nodejs
+  - npm
+  - eslint
+  - git
+  - github
+  - open-source
+
+references:
+  - type: conference-paper
+    title: "Chrome Home: Six Fun Activities Introducing Basic Web Programming Techniques"
+    authors:
+      - family-names: Case
+        given-names: Denise
+        orcid: "https://orcid.org/0000-0001-6165-7389"
+      - family-names: Hawley
+        given-names: Douglas
+    collection-title: "Proceedings of the 49th ACM Technical Symposium on Computer Science Education"
+    conference:
+      name: "SIGCSE 2018"
+      city: "Baltimore"
+      region: "Maryland"
+      country: "US"
+    publisher:
+      name: "ACM"
+    year: 2018
+    month: 2
+    start: 1054
+    end: 1054
+    doi: "10.1145/3159450.3162362"
+    url: "https://dl.acm.org/doi/10.1145/3159450.3162362"
